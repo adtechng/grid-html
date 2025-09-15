@@ -1,0 +1,125 @@
+body{
+padding: 0;
+margin: 0;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    background-color: #0c0c0c;
+    color: white;
+    margin-bottom: 20px;
+}
+.nav .logo a{
+   color: white;
+   text-decoration: none;
+   margin: 20px;
+   font-size: larger;
+
+}
+
+.nav .menu a{
+   padding: 0px 10px;
+    text-decoration: none;
+    color: white;
+    font-size: larger; 
+}
+
+.container{
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+gap:10px;
+margin: 0 0 20px;
+}
+
+.team1{
+text-align: center;
+box-shadow: 2px 2px 3px rgb(122, 114, 114);
+border-radius: 8px;
+}
+
+img{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin-top: 20px;
+}
+
+h2{
+    font-size: smaller;
+    font-style: italic;
+    font-weight: bold;
+}
+p{
+    font-weight: lighter;
+    font-size: larger;
+    font-style: oblique;
+    text-decoration: underline;
+}
+@media screen and (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        height: auto;
+    }
+    .nav .logo, .nav .menu {
+        margin: 10px 0;
+    }
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .nav {
+        flex-direction: column;
+        height: auto;
+    }
+    .nav .logo, .nav .menu {
+        margin: 10px 0;
+    }
+    .container {
+        grid-template-columns: 1fr 1fr ;
+    }
+}
+
+
+.menus a:hover{
+    color: rgb(241, 238, 238);
+   font-style: italic;
+    font-weight: bold;
+
+} 
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+.navbar {
+    overflow: hidden;
+    background-color: #060505;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
